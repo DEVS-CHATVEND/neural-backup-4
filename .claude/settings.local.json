@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__figma__get_design_context",
+      "mcp__figma__get_screenshot",
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(grep:*)",
+      "Bash(dir /s \"c:\\\\Users\\\\PC\\\\Documents\\\\GitHub\\\\neural\\\\neural-business\\\\src\\\\components\\\\chat\")",
+      "Bash(npm install:*)"
+    ]
+  }
+}

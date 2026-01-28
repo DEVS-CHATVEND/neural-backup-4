@@ -1,0 +1,1025 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================
+   TYPOGRAPHY UTILITY CLASSES
+   Based on Figma Design System
+   ========================================== */
+
+@layer components {
+  /* Display XL */
+  .typography-display-xl-regular {
+    font-family: var(--display-xl-regular-font-family);
+    font-size: var(--display-xl-regular-font-size);
+    font-weight: var(--display-xl-regular-font-weight);
+    line-height: var(--display-xl-regular-line-height);
+    letter-spacing: var(--display-xl-regular-letter-spacing);
+  }
+  .typography-display-xl-medium {
+    font-family: var(--display-xl-medium-font-family);
+    font-size: var(--display-xl-medium-font-size);
+    font-weight: var(--display-xl-medium-font-weight);
+    line-height: var(--display-xl-medium-line-height);
+    letter-spacing: var(--display-xl-medium-letter-spacing);
+  }
+  .typography-display-xl-semibold {
+    font-family: var(--display-xl-semibold-font-family);
+    font-size: var(--display-xl-semibold-font-size);
+    font-weight: var(--display-xl-semibold-font-weight);
+    line-height: var(--display-xl-semibold-line-height);
+    letter-spacing: var(--display-xl-semibold-letter-spacing);
+  }
+  .typography-display-xl-bold {
+    font-family: var(--display-xl-bold-font-family);
+    font-size: var(--display-xl-bold-font-size);
+    font-weight: var(--display-xl-bold-font-weight);
+    line-height: var(--display-xl-bold-line-height);
+    letter-spacing: var(--display-xl-bold-letter-spacing);
+  }
+
+  /* Display LG */
+  .typography-display-lg-regular {
+    font-family: var(--display-lg-regular-font-family);
+    font-size: var(--display-lg-regular-font-size);
+    font-weight: var(--display-lg-regular-font-weight);
+    line-height: var(--display-lg-regular-line-height);
+    letter-spacing: var(--display-lg-regular-letter-spacing);
+  }
+  .typography-display-lg-medium {
+    font-family: var(--display-lg-medium-font-family);
+    font-size: var(--display-lg-medium-font-size);
+    font-weight: var(--display-lg-medium-font-weight);
+    line-height: var(--display-lg-medium-line-height);
+    letter-spacing: var(--display-lg-medium-letter-spacing);
+  }
+  .typography-display-lg-semibold {
+    font-family: var(--display-lg-semibold-font-family);
+    font-size: var(--display-lg-semibold-font-size);
+    font-weight: var(--display-lg-semibold-font-weight);
+    line-height: var(--display-lg-semibold-line-height);
+    letter-spacing: var(--display-lg-semibold-letter-spacing);
+  }
+  .typography-display-lg-bold {
+    font-family: var(--display-lg-bold-font-family);
+    font-size: var(--display-lg-bold-font-size);
+    font-weight: var(--display-lg-bold-font-weight);
+    line-height: var(--display-lg-bold-line-height);
+    letter-spacing: var(--display-lg-bold-letter-spacing);
+  }
+
+  /* Display MD */
+  .typography-display-md-regular {
+    font-family: var(--display-md-regular-font-family);
+    font-size: var(--display-md-regular-font-size);
+    font-weight: var(--display-md-regular-font-weight);
+    line-height: var(--display-md-regular-line-height);
+    letter-spacing: var(--display-md-regular-letter-spacing);
+  }
+  .typography-display-md-medium {
+    font-family: var(--display-md-medium-font-family);
+    font-size: var(--display-md-medium-font-size);
+    font-weight: var(--display-md-medium-font-weight);
+    line-height: var(--display-md-medium-line-height);
+    letter-spacing: var(--display-md-medium-letter-spacing);
+  }
+  .typography-display-md-semibold {
+    font-family: var(--display-md-semibold-font-family);
+    font-size: var(--display-md-semibold-font-size);
+    font-weight: var(--display-md-semibold-font-weight);
+    line-height: var(--display-md-semibold-line-height);
+    letter-spacing: var(--display-md-semibold-letter-spacing);
+  }
+  .typography-display-md-bold {
+    font-family: var(--display-md-bold-font-family);
+    font-size: var(--display-md-bold-font-size);
+    font-weight: var(--display-md-bold-font-weight);
+    line-height: var(--display-md-bold-line-height);
+    letter-spacing: var(--display-md-bold-letter-spacing);
+  }
+
+  /* Display SM */
+  .typography-display-sm-regular {
+    font-family: var(--display-sm-regular-font-family);
+    font-size: var(--display-sm-regular-font-size);
+    font-weight: var(--display-sm-regular-font-weight);
+    line-height: var(--display-sm-regular-line-height);
+    letter-spacing: var(--display-sm-regular-letter-spacing);
+  }
+  .typography-display-sm-medium {
+    font-family: var(--display-sm-medium-font-family);
+    font-size: var(--display-sm-medium-font-size);
+    font-weight: var(--display-sm-medium-font-weight);
+    line-height: var(--display-sm-medium-line-height);
+    letter-spacing: var(--display-sm-medium-letter-spacing);
+  }
+  .typography-display-sm-semibold {
+    font-family: var(--display-sm-semibold-font-family);
+    font-size: var(--display-sm-semibold-font-size);
+    font-weight: var(--display-sm-semibold-font-weight);
+    line-height: var(--display-sm-semibold-line-height);
+    letter-spacing: var(--display-sm-semibold-letter-spacing);
+  }
+  .typography-display-sm-bold {
+    font-family: var(--display-sm-bold-font-family);
+    font-size: var(--display-sm-bold-font-size);
+    font-weight: var(--display-sm-bold-font-weight);
+    line-height: var(--display-sm-bold-line-height);
+    letter-spacing: var(--display-sm-bold-letter-spacing);
+  }
+
+  /* Display XS */
+  .typography-display-xs-regular {
+    font-family: var(--display-xs-regular-font-family);
+    font-size: var(--display-xs-regular-font-size);
+    font-weight: var(--display-xs-regular-font-weight);
+    line-height: var(--display-xs-regular-line-height);
+    letter-spacing: var(--display-xs-regular-letter-spacing);
+  }
+  .typography-display-xs-medium {
+    font-family: var(--display-xs-medium-font-family);
+    font-size: var(--display-xs-medium-font-size);
+    font-weight: var(--display-xs-medium-font-weight);
+    line-height: var(--display-xs-medium-line-height);
+    letter-spacing: var(--display-xs-medium-letter-spacing);
+  }
+  .typography-display-xs-semibold {
+    font-family: var(--display-xs-semibold-font-family);
+    font-size: var(--display-xs-semibold-font-size);
+    font-weight: var(--display-xs-semibold-font-weight);
+    line-height: var(--display-xs-semibold-line-height);
+    letter-spacing: var(--display-xs-semibold-letter-spacing);
+  }
+  .typography-display-xs-bold {
+    font-family: var(--display-xs-bold-font-family);
+    font-size: var(--display-xs-bold-font-size);
+    font-weight: var(--display-xs-bold-font-weight);
+    line-height: var(--display-xs-bold-line-height);
+    letter-spacing: var(--display-xs-bold-letter-spacing);
+  }
+
+  /* Text XL */
+  .typography-text-xl-regular {
+    font-family: var(--text-xl-regular-font-family);
+    font-size: var(--text-xl-regular-font-size);
+    font-weight: var(--text-xl-regular-font-weight);
+    line-height: var(--text-xl-regular-line-height);
+    letter-spacing: var(--text-xl-regular-letter-spacing);
+  }
+  .typography-text-xl-medium {
+    font-family: var(--text-xl-medium-font-family);
+    font-size: var(--text-xl-medium-font-size);
+    font-weight: var(--text-xl-medium-font-weight);
+    line-height: var(--text-xl-medium-line-height);
+    letter-spacing: var(--text-xl-medium-letter-spacing);
+  }
+  .typography-text-xl-semibold {
+    font-family: var(--text-xl-semibold-font-family);
+    font-size: var(--text-xl-semibold-font-size);
+    font-weight: var(--text-xl-semibold-font-weight);
+    line-height: var(--text-xl-semibold-line-height);
+    letter-spacing: var(--text-xl-semibold-letter-spacing);
+  }
+  .typography-text-xl-bold {
+    font-family: var(--text-xl-bold-font-family);
+    font-size: var(--text-xl-bold-font-size);
+    font-weight: var(--text-xl-bold-font-weight);
+    line-height: var(--text-xl-bold-line-height);
+    letter-spacing: var(--text-xl-bold-letter-spacing);
+  }
+
+  /* Text LG */
+  .typography-text-lg-regular {
+    font-family: var(--text-lg-regular-font-family);
+    font-size: var(--text-lg-regular-font-size);
+    font-weight: var(--text-lg-regular-font-weight);
+    line-height: var(--text-lg-regular-line-height);
+    letter-spacing: var(--text-lg-regular-letter-spacing);
+  }
+  .typography-text-lg-medium {
+    font-family: var(--text-lg-medium-font-family);
+    font-size: var(--text-lg-medium-font-size);
+    font-weight: var(--text-lg-medium-font-weight);
+    line-height: var(--text-lg-medium-line-height);
+    letter-spacing: var(--text-lg-medium-letter-spacing);
+  }
+  .typography-text-lg-semibold {
+    font-family: var(--text-lg-semibold-font-family);
+    font-size: var(--text-lg-semibold-font-size);
+    font-weight: var(--text-lg-semibold-font-weight);
+    line-height: var(--text-lg-semibold-line-height);
+    letter-spacing: var(--text-lg-semibold-letter-spacing);
+  }
+  .typography-text-lg-bold {
+    font-family: var(--text-lg-bold-font-family);
+    font-size: var(--text-lg-bold-font-size);
+    font-weight: var(--text-lg-bold-font-weight);
+    line-height: var(--text-lg-bold-line-height);
+    letter-spacing: var(--text-lg-bold-letter-spacing);
+  }
+
+  /* Text MD */
+  .typography-text-md-regular {
+    font-family: var(--text-md-regular-font-family);
+    font-size: var(--text-md-regular-font-size);
+    font-weight: var(--text-md-regular-font-weight);
+    line-height: var(--text-md-regular-line-height);
+    letter-spacing: var(--text-md-regular-letter-spacing);
+  }
+  .typography-text-md-medium {
+    font-family: var(--text-md-medium-font-family);
+    font-size: var(--text-md-medium-font-size);
+    font-weight: var(--text-md-medium-font-weight);
+    line-height: var(--text-md-medium-line-height);
+    letter-spacing: var(--text-md-medium-letter-spacing);
+  }
+  .typography-text-md-semibold {
+    font-family: var(--text-md-semibold-font-family);
+    font-size: var(--text-md-semibold-font-size);
+    font-weight: var(--text-md-semibold-font-weight);
+    line-height: var(--text-md-semibold-line-height);
+    letter-spacing: var(--text-md-semibold-letter-spacing);
+  }
+  .typography-text-md-bold {
+    font-family: var(--text-md-bold-font-family);
+    font-size: var(--text-md-bold-font-size);
+    font-weight: var(--text-md-bold-font-weight);
+    line-height: var(--text-md-bold-line-height);
+    letter-spacing: var(--text-md-bold-letter-spacing);
+  }
+
+  /* Text SM */
+  .typography-text-sm-regular {
+    font-family: var(--text-sm-regular-font-family);
+    font-size: var(--text-sm-regular-font-size);
+    font-weight: var(--text-sm-regular-font-weight);
+    line-height: var(--text-sm-regular-line-height);
+    letter-spacing: var(--text-sm-regular-letter-spacing);
+  }
+  .typography-text-sm-medium {
+    font-family: var(--text-sm-medium-font-family);
+    font-size: var(--text-sm-medium-font-size);
+    font-weight: var(--text-sm-medium-font-weight);
+    line-height: var(--text-sm-medium-line-height);
+    letter-spacing: var(--text-sm-medium-letter-spacing);
+  }
+  .typography-text-sm-semibold {
+    font-family: var(--text-sm-semibold-font-family);
+    font-size: var(--text-sm-semibold-font-size);
+    font-weight: var(--text-sm-semibold-font-weight);
+    line-height: var(--text-sm-semibold-line-height);
+    letter-spacing: var(--text-sm-semibold-letter-spacing);
+  }
+  .typography-text-sm-bold {
+    font-family: var(--text-sm-bold-font-family);
+    font-size: var(--text-sm-bold-font-size);
+    font-weight: var(--text-sm-bold-font-weight);
+    line-height: var(--text-sm-bold-line-height);
+    letter-spacing: var(--text-sm-bold-letter-spacing);
+  }
+
+  /* Text XS */
+  .typography-text-xs-regular {
+    font-family: var(--text-xs-regular-font-family);
+    font-size: var(--text-xs-regular-font-size);
+    font-weight: var(--text-xs-regular-font-weight);
+    line-height: var(--text-xs-regular-line-height);
+    letter-spacing: var(--text-xs-regular-letter-spacing);
+  }
+  .typography-text-xs-medium {
+    font-family: var(--text-xs-medium-font-family);
+    font-size: var(--text-xs-medium-font-size);
+    font-weight: var(--text-xs-medium-font-weight);
+    line-height: var(--text-xs-medium-line-height);
+    letter-spacing: var(--text-xs-medium-letter-spacing);
+  }
+  .typography-text-xs-semibold {
+    font-family: var(--text-xs-semibold-font-family);
+    font-size: var(--text-xs-semibold-font-size);
+    font-weight: var(--text-xs-semibold-font-weight);
+    line-height: var(--text-xs-semibold-line-height);
+    letter-spacing: var(--text-xs-semibold-letter-spacing);
+  }
+  .typography-text-xs-bold {
+    font-family: var(--text-xs-bold-font-family);
+    font-size: var(--text-xs-bold-font-size);
+    font-weight: var(--text-xs-bold-font-weight);
+    line-height: var(--text-xs-bold-line-height);
+    letter-spacing: var(--text-xs-bold-letter-spacing);
+  }
+
+  /* Text XXS */
+  .typography-text-xxs-regular {
+    font-family: var(--text-xxs-regular-font-family);
+    font-size: var(--text-xxs-regular-font-size);
+    font-weight: var(--text-xxs-regular-font-weight);
+    line-height: var(--text-xxs-regular-line-height);
+    letter-spacing: var(--text-xxs-regular-letter-spacing);
+  }
+  .typography-text-xxs-medium {
+    font-family: var(--text-xxs-medium-font-family);
+    font-size: var(--text-xxs-medium-font-size);
+    font-weight: var(--text-xxs-medium-font-weight);
+    line-height: var(--text-xxs-medium-line-height);
+    letter-spacing: var(--text-xxs-medium-letter-spacing);
+  }
+  .typography-text-xxs-semibold {
+    font-family: var(--text-xxs-semibold-font-family);
+    font-size: var(--text-xxs-semibold-font-size);
+    font-weight: var(--text-xxs-semibold-font-weight);
+    line-height: var(--text-xxs-semibold-line-height);
+    letter-spacing: var(--text-xxs-semibold-letter-spacing);
+  }
+  .typography-text-xxs-bold {
+    font-family: var(--text-xxs-bold-font-family);
+    font-size: var(--text-xxs-bold-font-size);
+    font-weight: var(--text-xxs-bold-font-weight);
+    line-height: var(--text-xxs-bold-line-height);
+    letter-spacing: var(--text-xxs-bold-letter-spacing);
+  }
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    @apply bg-[#0e0d12] h-screen w-screen overflow-hidden;
+    margin: 0;
+    padding: 0;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    @apply appearance-none bg-transparent border-0 outline-none;
+  }
+}
+
+@layer components {
+  .all-\[unset\] {
+    all: unset;
+  }
+}
+
+/* Button Gradient - Free Trial Button */
+.button-gradient {
+  background: linear-gradient(#0e0d12, #0e0d12) padding-box,
+              radial-gradient(150% 150% at 50% 50%, #4FB3AE 0%, #5a9a97 30%, var(--color-primary-500) 100%) border-box;
+  border: 3px solid transparent;
+  border-radius: 12px;
+  transition: all 800ms cubic-bezier(0.3, 1.5, 0.6, 1);
+}
+
+.button-gradient:hover {
+  background: linear-gradient(#0e0d12, #0e0d12) padding-box,
+              radial-gradient(120% 120% at 100% 100%, #4FB3AE 0%, #5a9a97 30%, var(--color-primary-500) 70%, #4FB3AE 100%) border-box;
+}
+
+:root {
+  --color-neutral-900: rgba(14, 13, 18, 0.78);
+  --color-neutral-25: #fcfcfc;
+  --color-neutral-300: #9f9ea0;
+  --color-neutral-500: #6e6e71;
+  --color-neutral-700: #3e3d41;
+  --color-primary-500: #6a5acd;
+  --color-primary-600: #5a4abd;
+  --color-success-500: #12B76A;
+  --avatar-user-squareolivia-rhye-color-background: rgba(199, 185, 218, 1);
+  --black: rgba(0, 0, 0, 1);
+  --brand500-85: rgba(92, 78, 178, 0.85);
+  --display-lg-bold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-lg-bold-font-size: 48px;
+  --display-lg-bold-font-style: normal;
+  --display-lg-bold-font-weight: 700;
+  --display-lg-bold-letter-spacing: -0.96px;
+  --display-lg-bold-line-height: 60px;
+  --display-lg-medium-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-lg-medium-font-size: 48px;
+  --display-lg-medium-font-style: normal;
+  --display-lg-medium-font-weight: 500;
+  --display-lg-medium-letter-spacing: -0.96px;
+  --display-lg-medium-line-height: 60px;
+  --display-lg-regular-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-lg-regular-font-size: 48px;
+  --display-lg-regular-font-style: normal;
+  --display-lg-regular-font-weight: 400;
+  --display-lg-regular-letter-spacing: -0.96px;
+  --display-lg-regular-line-height: 60px;
+  --display-lg-semibold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-lg-semibold-font-size: 48px;
+  --display-lg-semibold-font-style: normal;
+  --display-lg-semibold-font-weight: 600;
+  --display-lg-semibold-letter-spacing: -0.96px;
+  --display-lg-semibold-line-height: 60px;
+  --display-md-bold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-md-bold-font-size: 36px;
+  --display-md-bold-font-style: normal;
+  --display-md-bold-font-weight: 700;
+  --display-md-bold-letter-spacing: -0.72px;
+  --display-md-bold-line-height: 44px;
+  --display-md-medium-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-md-medium-font-size: 36px;
+  --display-md-medium-font-style: normal;
+  --display-md-medium-font-weight: 500;
+  --display-md-medium-letter-spacing: -0.72px;
+  --display-md-medium-line-height: 44px;
+  --display-md-regular-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-md-regular-font-size: 36px;
+  --display-md-regular-font-style: normal;
+  --display-md-regular-font-weight: 400;
+  --display-md-regular-letter-spacing: -0.72px;
+  --display-md-regular-line-height: 44px;
+  --display-md-semibold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-md-semibold-font-size: 36px;
+  --display-md-semibold-font-style: normal;
+  --display-md-semibold-font-weight: 600;
+  --display-md-semibold-letter-spacing: -0.72px;
+  --display-md-semibold-line-height: 44px;
+  --display-sm-bold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-sm-bold-font-size: 30px;
+  --display-sm-bold-font-style: normal;
+  --display-sm-bold-font-weight: 700;
+  --display-sm-bold-letter-spacing: 0px;
+  --display-sm-bold-line-height: 38px;
+  --display-sm-medium-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-sm-medium-font-size: 30px;
+  --display-sm-medium-font-style: normal;
+  --display-sm-medium-font-weight: 500;
+  --display-sm-medium-letter-spacing: 0px;
+  --display-sm-medium-line-height: 38px;
+  --display-sm-regular-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-sm-regular-font-size: 30px;
+  --display-sm-regular-font-style: normal;
+  --display-sm-regular-font-weight: 400;
+  --display-sm-regular-letter-spacing: 0px;
+  --display-sm-regular-line-height: 38px;
+  --display-sm-semibold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-sm-semibold-font-size: 30px;
+  --display-sm-semibold-font-style: normal;
+  --display-sm-semibold-font-weight: 600;
+  --display-sm-semibold-letter-spacing: 0px;
+  --display-sm-semibold-line-height: 38px;
+  --display-xl-bold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-xl-bold-font-size: 60px;
+  --display-xl-bold-font-style: normal;
+  --display-xl-bold-font-weight: 700;
+  --display-xl-bold-letter-spacing: -1.2px;
+  --display-xl-bold-line-height: 72px;
+  --display-xl-medium-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-xl-medium-font-size: 60px;
+  --display-xl-medium-font-style: normal;
+  --display-xl-medium-font-weight: 500;
+  --display-xl-medium-letter-spacing: -1.2px;
+  --display-xl-medium-line-height: 72px;
+  --display-xl-regular-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-xl-regular-font-size: 60px;
+  --display-xl-regular-font-style: normal;
+  --display-xl-regular-font-weight: 400;
+  --display-xl-regular-letter-spacing: -1.2px;
+  --display-xl-regular-line-height: 72px;
+  --display-xl-semibold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-xl-semibold-font-size: 60px;
+  --display-xl-semibold-font-style: normal;
+  --display-xl-semibold-font-weight: 600;
+  --display-xl-semibold-letter-spacing: -1.2px;
+  --display-xl-semibold-line-height: 72px;
+  --display-xs-bold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-xs-bold-font-size: 24px;
+  --display-xs-bold-font-style: normal;
+  --display-xs-bold-font-weight: 700;
+  --display-xs-bold-letter-spacing: 0px;
+  --display-xs-bold-line-height: 32px;
+  --display-xs-medium-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-xs-medium-font-size: 24px;
+  --display-xs-medium-font-style: normal;
+  --display-xs-medium-font-weight: 500;
+  --display-xs-medium-letter-spacing: 0px;
+  --display-xs-medium-line-height: 32px;
+  --display-xs-regular-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-xs-regular-font-size: 24px;
+  --display-xs-regular-font-style: normal;
+  --display-xs-regular-font-weight: 400;
+  --display-xs-regular-letter-spacing: 0px;
+  --display-xs-regular-line-height: 32px;
+  --display-xs-semibold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display-xs-semibold-font-size: 24px;
+  --display-xs-semibold-font-style: normal;
+  --display-xs-semibold-font-weight: 600;
+  --display-xs-semibold-letter-spacing: 0px;
+  --display-xs-semibold-line-height: 32px;
+  --drop-shadown: 0px 0px 6.010000228881836px 18.1299991607666px
+    rgba(255, 255, 255, 0.2);
+  --shadow-2xl: 0px 24px 48px -12px rgba(10, 13, 18, 0.18);
+  --shadow-lg: 0px 4px 6px -2px rgba(10, 13, 18, 0.03), 0px 12px 16px -4px
+    rgba(10, 13, 18, 0.08);
+  --shadow-xs-cb-true-primary-200: 0px 0px 0px 1px rgba(62, 61, 65, 1), 0px 1px
+    2px 0px rgba(10, 13, 18, 0.05);
+  --shadow-xs-focused-4px-error-300: 0px 0px 0px 2px rgba(62, 61, 65, 1), 0px
+    1px 2px 0px rgba(10, 13, 18, 0.05);
+  --shadow-xs-focused-4px-gray-100: 0px 0px 0px 2px rgba(252, 252, 252, 1), 0px
+    1px 2px 0px rgba(10, 13, 18, 0.05);
+  --shadow-xs-focused-4px-primary-500: 0px 0px 0px 2px rgba(62, 61, 65, 1), 0px
+    1px 2px 0px rgba(10, 13, 18, 0.05);
+  --shadow-xs-focused-4px-secondary-gray-50: 0px 0px 0px 2px
+    rgba(231, 231, 231, 1), 0px 1px 2px 0px rgba(10, 13, 18, 0.05);
+  --shadow-xs-focused-4px-success-300: 0px 0px 0px 2px rgba(108, 233, 166, 1),
+    0px 1px 2px 0px rgba(10, 13, 18, 0.05);
+  --text-lg-bold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-lg-bold-font-size: 18px;
+  --text-lg-bold-font-style: normal;
+  --text-lg-bold-font-weight: 700;
+  --text-lg-bold-letter-spacing: 0px;
+  --text-lg-bold-line-height: 28px;
+  --text-lg-medium-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-lg-medium-font-size: 18px;
+  --text-lg-medium-font-style: normal;
+  --text-lg-medium-font-weight: 500;
+  --text-lg-medium-letter-spacing: 0px;
+  --text-lg-medium-line-height: 28px;
+  --text-lg-regular-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-lg-regular-font-size: 18px;
+  --text-lg-regular-font-style: normal;
+  --text-lg-regular-font-weight: 400;
+  --text-lg-regular-letter-spacing: 0px;
+  --text-lg-regular-line-height: 28px;
+  --text-lg-semibold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-lg-semibold-font-size: 18px;
+  --text-lg-semibold-font-style: normal;
+  --text-lg-semibold-font-weight: 600;
+  --text-lg-semibold-letter-spacing: 0px;
+  --text-lg-semibold-line-height: 28px;
+  --text-md-bold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-md-bold-font-size: 16px;
+  --text-md-bold-font-style: normal;
+  --text-md-bold-font-weight: 700;
+  --text-md-bold-letter-spacing: 0px;
+  --text-md-bold-line-height: 24px;
+  --text-md-medium-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-md-medium-font-size: 16px;
+  --text-md-medium-font-style: normal;
+  --text-md-medium-font-weight: 500;
+  --text-md-medium-letter-spacing: 0px;
+  --text-md-medium-line-height: 24px;
+  --text-md-regular-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-md-regular-font-size: 16px;
+  --text-md-regular-font-style: normal;
+  --text-md-regular-font-weight: 400;
+  --text-md-regular-letter-spacing: 0px;
+  --text-md-regular-line-height: 24px;
+  --text-md-semibold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-md-semibold-font-size: 16px;
+  --text-md-semibold-font-style: normal;
+  --text-md-semibold-font-weight: 600;
+  --text-md-semibold-letter-spacing: 0px;
+  --text-md-semibold-line-height: 24px;
+  --text-sm-bold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-sm-bold-font-size: 14px;
+  --text-sm-bold-font-style: normal;
+  --text-sm-bold-font-weight: 700;
+  --text-sm-bold-letter-spacing: 0px;
+  --text-sm-bold-line-height: 20px;
+  --text-sm-medium-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-sm-medium-font-size: 14px;
+  --text-sm-medium-font-style: normal;
+  --text-sm-medium-font-weight: 500;
+  --text-sm-medium-letter-spacing: 0px;
+  --text-sm-medium-line-height: 20px;
+  --text-sm-regular-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-sm-regular-font-size: 14px;
+  --text-sm-regular-font-style: normal;
+  --text-sm-regular-font-weight: 400;
+  --text-sm-regular-letter-spacing: 0px;
+  --text-sm-regular-line-height: 20px;
+  --text-sm-semibold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-sm-semibold-font-size: 14px;
+  --text-sm-semibold-font-style: normal;
+  --text-sm-semibold-font-weight: 600;
+  --text-sm-semibold-letter-spacing: 0px;
+  --text-sm-semibold-line-height: 20px;
+  --text-xl-bold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xl-bold-font-size: 20px;
+  --text-xl-bold-font-style: normal;
+  --text-xl-bold-font-weight: 700;
+  --text-xl-bold-letter-spacing: 0px;
+  --text-xl-bold-line-height: 30px;
+  --text-xl-medium-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xl-medium-font-size: 20px;
+  --text-xl-medium-font-style: normal;
+  --text-xl-medium-font-weight: 500;
+  --text-xl-medium-letter-spacing: 0px;
+  --text-xl-medium-line-height: 30px;
+  --text-xl-regular-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xl-regular-font-size: 20px;
+  --text-xl-regular-font-style: normal;
+  --text-xl-regular-font-weight: 400;
+  --text-xl-regular-letter-spacing: 0px;
+  --text-xl-regular-line-height: 30px;
+  --text-xl-semibold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xl-semibold-font-size: 20px;
+  --text-xl-semibold-font-style: normal;
+  --text-xl-semibold-font-weight: 600;
+  --text-xl-semibold-letter-spacing: 0px;
+  --text-xl-semibold-line-height: 30px;
+  --text-xs-bold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xs-bold-font-size: 12px;
+  --text-xs-bold-font-style: normal;
+  --text-xs-bold-font-weight: 700;
+  --text-xs-bold-letter-spacing: 0px;
+  --text-xs-bold-line-height: 18px;
+  --text-xs-medium-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xs-medium-font-size: 12px;
+  --text-xs-medium-font-style: normal;
+  --text-xs-medium-font-weight: 500;
+  --text-xs-medium-letter-spacing: 0px;
+  --text-xs-medium-line-height: 18px;
+  --text-xs-regular-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xs-regular-font-size: 12px;
+  --text-xs-regular-font-style: normal;
+  --text-xs-regular-font-weight: 400;
+  --text-xs-regular-letter-spacing: 0px;
+  --text-xs-regular-line-height: 18px;
+  --text-xs-semibold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xs-semibold-font-size: 12px;
+  --text-xs-semibold-font-style: normal;
+  --text-xs-semibold-font-weight: 600;
+  --text-xs-semibold-letter-spacing: 0px;
+  --text-xs-semibold-line-height: 18px;
+  --text-xxs-bold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xxs-bold-font-size: 10px;
+  --text-xxs-bold-font-style: normal;
+  --text-xxs-bold-font-weight: 700;
+  --text-xxs-bold-letter-spacing: 0px;
+  --text-xxs-bold-line-height: 16px;
+  --text-xxs-medium-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xxs-medium-font-size: 10px;
+  --text-xxs-medium-font-style: normal;
+  --text-xxs-medium-font-weight: 500;
+  --text-xxs-medium-letter-spacing: 0px;
+  --text-xxs-medium-line-height: 16px;
+  --text-xxs-regular-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xxs-regular-font-size: 10px;
+  --text-xxs-regular-font-style: normal;
+  --text-xxs-regular-font-weight: 400;
+  --text-xxs-regular-letter-spacing: 0px;
+  --text-xxs-regular-line-height: 16px;
+  --text-xxs-semibold-font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --text-xxs-semibold-font-size: 10px;
+  --text-xxs-semibold-font-style: normal;
+  --text-xxs-semibold-font-weight: 600;
+  --text-xxs-semibold-letter-spacing: 0px;
+  --text-xxs-semibold-line-height: 16px;
+  --white: rgba(255, 255, 255, 1);
+}
+
+:root {
+  --animate-spin: spin 1s linear infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-fade-up {
+  animation: fade-up 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-marquee {
+  animation: marquee var(--duration) infinite linear;
+}
+
+.animate-marquee-vertical {
+  animation: marquee-vertical var(--duration) linear infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer 8s infinite;
+}
+
+.animate-spin {
+  animation: var(--animate-spin);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes image-glow {
+  0% {
+    opacity: 0;
+    animation-timing-function: cubic-bezier(0.74, 0.25, 0.76, 1);
+  }
+
+  10% {
+    opacity: 0.7;
+    animation-timing-function: cubic-bezier(0.12, 0.01, 0.08, 0.99);
+  }
+
+  to {
+    opacity: 0.4;
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes shimmer {
+  0%,
+  90%,
+  to {
+    background-position: calc(-100% - var(--shimmer-width)) 0;
+  }
+
+  30%,
+  60% {
+    background-position: calc(100% + var(--shimmer-width)) 0;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translate(0);
+  }
+
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes marquee-vertical {
+  0% {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(calc(-100% - var(--gap)));
+  }
+}
+
+/* Agent Transition Animation - Simple and Clean */
+@keyframes agent-transition {
+  0% {
+    opacity: 1;
+    filter: brightness(1);
+  }
+  20% {
+    opacity: 0.6;
+    filter: brightness(1.8) saturate(1.5);
+  }
+  40% {
+    opacity: 0.3;
+    filter: brightness(2.5) saturate(2);
+  }
+  50% {
+    opacity: 0;
+    filter: brightness(3);
+  }
+  60% {
+    opacity: 0.3;
+    filter: brightness(2.5) saturate(2);
+  }
+  80% {
+    opacity: 0.7;
+    filter: brightness(1.5) saturate(1.3);
+  }
+  100% {
+    opacity: 1;
+    filter: brightness(1) saturate(1);
+  }
+}
+
+@keyframes color-flash {
+  0%, 100% {
+    opacity: 0;
+  }
+  30%, 50% {
+    opacity: 0.6;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+
+.animate-agent-transition {
+  animation: agent-transition 0.5s ease-in-out forwards;
+}
+
+.animate-color-flash {
+  animation: color-flash 0.5s ease-in-out forwards;
+}
+
+/* Lightning/Storm Flash Effect - Only for Upgrade Transitions */
+@keyframes storm-flash {
+  0% { opacity: 0; }
+  5% { opacity: 0.8; }
+  10% { opacity: 0; }
+  15% { opacity: 0.4; }
+  20% { opacity: 0; }
+  50% { opacity: 0; }
+  55% { opacity: 0.6; }
+  60% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+.lightning-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: #fff;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 50;
+  mix-blend-mode: overlay;
+}
+
+.active-storm {
+  animation: storm-flash 0.8s linear infinite;
+}
+
+/* Zoom-out Entry Animation for new agent */
+@keyframes zoom-out-entry {
+  0% {
+    transform: scale(1.15);
+    filter: blur(10px);
+  }
+  100% {
+    transform: scale(1);
+    filter: blur(0px);
+  }
+}
+
+.anim-entry-zoom {
+  animation: zoom-out-entry 0.8s ease-out forwards;
+}
+
+/* Exit effects for current agent - Upgrade (zoom in) */
+.effect-blur-zoom-in {
+  filter: blur(15px) brightness(1.3);
+  transform: scale(1.15);
+  transition: filter 1.5s ease, transform 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Exit effects for current agent - Downgrade (zoom out) */
+.effect-blur-zoom-out {
+  filter: blur(15px) brightness(1.3);
+  transform: scale(0.9);
+  transition: filter 1s ease, transform 1s ease;
+}
+
+/* Voice Button Expand Animations */
+@keyframes slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-left {
+  animation: slide-in-left 0.3s ease-out forwards;
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.3s ease-out forwards;
+}
+
+/* Slide Up Animation */
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out forwards;
+}
+
+/* Thinking Dots Animation */
+@keyframes dots-pulse {
+  0%, 80%, 100% {
+    transform: scale(0.6);
+    opacity: 0.4;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-dot-1 {
+  animation: dots-pulse 1.4s infinite ease-in-out;
+  animation-delay: 0s;
+}
+
+.animate-dot-2 {
+  animation: dots-pulse 1.4s infinite ease-in-out;
+  animation-delay: 0.2s;
+}
+
+.animate-dot-3 {
+  animation: dots-pulse 1.4s infinite ease-in-out;
+  animation-delay: 0.4s;
+}
+
+/* ==========================================
+   LOADING SCREEN
+   ========================================== */
+
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  background-color: #0e0d12;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease-out;
+}
+
+.loading-screen.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 3px solid #26252a;
+  border-top-color: #6a5acd;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==========================================
+   CUSTOM SCROLLBAR - Minimalist Dark
+   ========================================== */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #26252a transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #26252a;
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #3e3d41;
+}

@@ -1,0 +1,78 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        "avatar-user-squareolivia-rhye-color-background":
+          "var(--avatar-user-squareolivia-rhye-color-background)",
+        black: "var(--black)",
+        "brand500-85": "var(--brand500-85)",
+        white: "var(--white)",
+      },
+      fontFamily: {
+        "display-lg-bold": "var(--display-lg-bold-font-family)",
+        "display-lg-medium": "var(--display-lg-medium-font-family)",
+        "display-lg-regular": "var(--display-lg-regular-font-family)",
+        "display-lg-semibold": "var(--display-lg-semibold-font-family)",
+        "display-md-bold": "var(--display-md-bold-font-family)",
+        "display-md-medium": "var(--display-md-medium-font-family)",
+        "display-md-regular": "var(--display-md-regular-font-family)",
+        "display-md-semibold": "var(--display-md-semibold-font-family)",
+        "display-sm-bold": "var(--display-sm-bold-font-family)",
+        "display-sm-medium": "var(--display-sm-medium-font-family)",
+        "display-sm-regular": "var(--display-sm-regular-font-family)",
+        "display-sm-semibold": "var(--display-sm-semibold-font-family)",
+        "display-xl-bold": "var(--display-xl-bold-font-family)",
+        "display-xl-medium": "var(--display-xl-medium-font-family)",
+        "display-xl-regular": "var(--display-xl-regular-font-family)",
+        "display-xl-semibold": "var(--display-xl-semibold-font-family)",
+        "display-xs-bold": "var(--display-xs-bold-font-family)",
+        "display-xs-medium": "var(--display-xs-medium-font-family)",
+        "display-xs-regular": "var(--display-xs-regular-font-family)",
+        "display-xs-semibold": "var(--display-xs-semibold-font-family)",
+        "text-lg-bold": "var(--text-lg-bold-font-family)",
+        "text-lg-medium": "var(--text-lg-medium-font-family)",
+        "text-lg-regular": "var(--text-lg-regular-font-family)",
+        "text-lg-semibold": "var(--text-lg-semibold-font-family)",
+        "text-md-bold": "var(--text-md-bold-font-family)",
+        "text-md-medium": "var(--text-md-medium-font-family)",
+        "text-md-regular": "var(--text-md-regular-font-family)",
+        "text-md-semibold": "var(--text-md-semibold-font-family)",
+        "text-sm-bold": "var(--text-sm-bold-font-family)",
+        "text-sm-medium": "var(--text-sm-medium-font-family)",
+        "text-sm-regular": "var(--text-sm-regular-font-family)",
+        "text-sm-semibold": "var(--text-sm-semibold-font-family)",
+        "text-xl-bold": "var(--text-xl-bold-font-family)",
+        "text-xl-medium": "var(--text-xl-medium-font-family)",
+        "text-xl-regular": "var(--text-xl-regular-font-family)",
+        "text-xl-semibold": "var(--text-xl-semibold-font-family)",
+        "text-xs-bold": "var(--text-xs-bold-font-family)",
+        "text-xs-medium": "var(--text-xs-medium-font-family)",
+        "text-xs-regular": "var(--text-xs-regular-font-family)",
+        "text-xs-semibold": "var(--text-xs-semibold-font-family)",
+        "text-xxs-bold": "var(--text-xxs-bold-font-family)",
+        "text-xxs-medium": "var(--text-xxs-medium-font-family)",
+        "text-xxs-regular": "var(--text-xxs-regular-font-family)",
+        "text-xxs-semibold": "var(--text-xxs-semibold-font-family)",
+      },
+      boxShadow: {
+        "drop-shadown": "var(--drop-shadown)",
+        "shadow-2xl": "var(--shadow-2xl)",
+        "shadow-lg": "var(--shadow-lg)",
+        "shadow-xs-cb-true-primary-200": "var(--shadow-xs-cb-true-primary-200)",
+        "shadow-xs-focused-4px-error-300":
+          "var(--shadow-xs-focused-4px-error-300)",
+        "shadow-xs-focused-4px-gray-100":
+          "var(--shadow-xs-focused-4px-gray-100)",
+        "shadow-xs-focused-4px-primary-500":
+          "var(--shadow-xs-focused-4px-primary-500)",
+        "shadow-xs-focused-4px-secondary-gray-50":
+          "var(--shadow-xs-focused-4px-secondary-gray-50)",
+        "shadow-xs-focused-4px-success-300":
+          "var(--shadow-xs-focused-4px-success-300)",
+      },
+    },
+  },
+  plugins: [],
+};

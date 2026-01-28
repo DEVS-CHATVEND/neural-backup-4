@@ -1,0 +1,104 @@
+<svg width="272" height="354" viewBox="0 0 272 354" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_card_bg)">
+<!-- BACKGROUND - AZUL (X: 99.92, Y: -75.8) -->
+<g transform="translate(99.92, -75.8)">
+<g filter="url(#filter0_n_blue)">
+<g filter="url(#filter1_f_blue)">
+<path d="M174.425 135.549C202.808 75.5645 230.201 181.888 254.74 183.688C286.126 185.992 313.253 152.789 324.763 62.0746C339.15 -51.3181 302.845 -34.2567 214.673 -55.8696C126.501 -77.4825 23.8965 69.2922 80.8915 213.181C110.708 288.455 127.937 233.798 174.425 135.549Z" fill="url(#paint0_linear_blue)"/>
+</g>
+<g style="mix-blend-mode:plus-lighter" opacity="0.4" filter="url(#filter2_f_blue)">
+<path d="M174.425 135.549C202.808 75.5645 230.201 181.888 254.74 183.688C286.126 185.992 313.253 152.789 324.763 62.0746C339.15 -51.3181 302.845 -34.2567 214.673 -55.8696C126.501 -77.4825 23.8965 69.2922 80.8915 213.181C110.708 288.455 127.937 233.798 174.425 135.549Z" fill="url(#paint1_linear_blue)"/>
+</g>
+</g>
+</g>
+<!-- BACKGROUND - VERDE (X: -14.64, Y: 133.51) -->
+<g transform="translate(-14.64, 133.51)">
+<g filter="url(#filter0_n_green)">
+<g filter="url(#filter1_f_green)">
+<path d="M144.207 276.313C116.23 200.531 89.2288 334.857 65.0401 337.132C34.1034 340.042 -33.2661 239.107 -2.70231 144.797C63.5937 -59.7702 48.9214 194.132 135.834 166.827C151.013 162.058 245.108 14.7135 252.88 221.379C257.249 337.528 190.031 400.439 144.207 276.313Z" fill="url(#paint0_linear_green)"/>
+</g>
+<g style="mix-blend-mode:plus-lighter" opacity="0.4" filter="url(#filter2_f_green)">
+<path d="M144.207 276.313C116.23 200.531 89.2288 334.857 65.0401 337.132C34.1034 340.042 -33.2661 239.107 -2.70231 144.797C63.5937 -59.7702 48.9214 194.132 135.834 166.827C151.013 162.058 245.108 14.7135 252.88 221.379C257.249 337.528 190.031 400.439 144.207 276.313Z" fill="url(#paint1_linear_green)"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<!-- Filtros AZUL -->
+<filter id="filter0_n_blue" x="64.4531" y="-57.9978" width="263.369" height="306.363" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="1.4465713500976562 1.4465713500976562" stitchTiles="stitch" numOctaves="3" result="noise" seed="4143" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="shape" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(0, 0, 0, 0.25)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect1_noise_blue">
+<feMergeNode in="shape" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<filter id="filter1_f_blue" x="-7.62939e-05" y="-122.451" width="392.276" height="435.269" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="32.2266" result="effect1_foregroundBlur_blue"/>
+</filter>
+<filter id="filter2_f_blue" x="-7.62939e-05" y="-122.451" width="392.276" height="435.269" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="32.2266" result="effect1_foregroundBlur_blue2"/>
+</filter>
+<!-- Filtros VERDE -->
+<filter id="filter0_n_green" x="-10.4727" y="64.4532" width="263.555" height="279.69" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="1.4465713500976562 1.4465713500976562" stitchTiles="stitch" numOctaves="3" result="noise" seed="4143" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="shape" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(0, 0, 0, 0.25)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect1_noise_green">
+<feMergeNode in="shape" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<filter id="filter1_f_green" x="-74.9259" y="4.57764e-05" width="392.461" height="408.597" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="32.2266" result="effect1_foregroundBlur_green"/>
+</filter>
+<filter id="filter2_f_green" x="-74.9259" y="4.57764e-05" width="392.461" height="408.597" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="32.2266" result="effect1_foregroundBlur_green2"/>
+</filter>
+<!-- Gradientes AZUL -->
+<linearGradient id="paint0_linear_blue" x1="225.835" y1="70.0913" x2="117.128" y2="74.5632" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2E90FA"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_blue" x1="225.835" y1="70.0913" x2="117.128" y2="74.5632" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2E90FA"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<!-- Gradientes VERDE -->
+<linearGradient id="paint0_linear_green" x1="93.5327" y1="193.616" x2="200.756" y2="197.058" gradientUnits="userSpaceOnUse">
+<stop stop-color="#12B76A"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_green" x1="93.5327" y1="193.616" x2="200.756" y2="197.058" gradientUnits="userSpaceOnUse">
+<stop stop-color="#12B76A"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<!-- Clip Path -->
+<clipPath id="clip0_card_bg">
+<path d="M0 13.8258C0 6.19002 6.19002 0 13.8258 0H257.504C265.14 0 271.33 6.19002 271.33 13.8258V339.333C271.33 346.969 265.14 353.159 257.504 353.159H13.8258C6.19005 353.159 0 346.969 0 339.333V13.8258Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

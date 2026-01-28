@@ -1,0 +1,15 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Phone outline -->
+  <rect x="28" y="16" width="40" height="64" rx="6" stroke="#2cd9ff" stroke-width="3" fill="none"/>
+  <!-- Screen -->
+  <rect x="32" y="24" width="32" height="48" rx="2" fill="#26252a"/>
+  <!-- Home button indicator -->
+  <circle cx="48" cy="76" r="3" fill="#3e3d41"/>
+
+  <!-- Rotation arrow -->
+  <path d="M72 48C72 35.3 61.7 25 49 25" stroke="#2cd9ff" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M49 25L54 20M49 25L54 30" stroke="#2cd9ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M24 48C24 60.7 34.3 71 47 71" stroke="#2cd9ff" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M47 71L42 76M47 71L42 66" stroke="#2cd9ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
